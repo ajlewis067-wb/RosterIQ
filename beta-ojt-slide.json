@@ -1,0 +1,78 @@
+{
+  "positions": "GC,LC",
+  "profile": "Generic",
+  "max": 90,
+  "pre": 0,
+  "post": 0,
+  "break": 30,
+  "preferred": 60,
+  "priorities": [],
+  "events": [],
+  "mealRules": {
+    "min": 30,
+    "preferred": 30
+  },
+  "philosophy094": "training",
+  "dynamic": {
+    "GC": {
+      "enabled": true,
+      "mode": "required",
+      "windows": [
+        [
+          "07:00",
+          "07:45"
+        ]
+      ]
+    },
+    "LC": {
+      "enabled": true,
+      "mode": "required",
+      "windows": [
+        [
+          "07:45",
+          "09:45"
+        ]
+      ]
+    }
+  },
+  "people": [
+    {
+      "id": "DEV",
+      "active": true,
+      "quals": [
+        "GC"
+      ],
+      "start": "07:00",
+      "end": "08:30",
+      "training": [
+        "LC"
+      ],
+      "ojt": []
+    },
+    {
+      "id": "OJTI",
+      "active": true,
+      "quals": [
+        "LC"
+      ],
+      "start": "07:45",
+      "end": "08:45",
+      "training": [],
+      "ojt": [
+        "LC"
+      ],
+      "trainer": true
+    },
+    {
+      "id": "Relief",
+      "active": true,
+      "quals": [
+        "LC"
+      ],
+      "start": "08:30",
+      "end": "09:45",
+      "training": [],
+      "ojt": []
+    }
+  ]
+}
